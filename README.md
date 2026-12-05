@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Pratik 👋</h1>
+<h1 align="center">Hi, I'm Pattricks 👋</h1>
 
 <h3 align="center">Embedded Systems | Firmware Development | Electronics</h3>
 
